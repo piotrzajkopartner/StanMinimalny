@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Twój Magazyn - Stan Minimalny</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar glass-panel">
+            <div class="logo">
+                <h2>📦 StanMinimalny</h2>
+            </div>
+            <nav>
+                <button class="nav-btn active" data-target="dashboard">
+                    <span class="icon">📊</span> Dashboard
+                </button>
+                <button class="nav-btn" data-target="missing">
+                    <span class="icon">⚠️</span> Do Zamówienia
+                </button>
+                <button class="nav-btn" data-target="trends">
+                    <span class="icon">📈</span> Trendy Sprzedaży
+                </button>
+                <button class="nav-btn" data-target="basket">
+                    <span class="icon">🛒</span> Koszyk <span id="cart-counter" class="badge warning"
+                        style="margin-left:auto; display:none;">0</span>
+                </button>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="glass-panel top-bar">
+                <h1>Monitorowanie Asortymentu</h1>
+                <div class="user-profile">
+                    <span class="status-dot"></span> Połączono z bazą Nexo
+                </div>
+            </header>
+
+            <div id="content-area">
+                <!-- Widoki będą wstrzykiwane tutaj przez JS -->
+            </div>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
